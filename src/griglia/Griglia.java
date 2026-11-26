@@ -111,7 +111,7 @@ public class Griglia<T> {
      * griglia. Se la riga è fuori lancia IllegalArgumentException.
      */
     public List<T> riga(int riga) {
-        if(riga >= numRighe){
+        if(riga >= numRighe || riga < 0){
             throw new IllegalArgumentException("La riga è fuori dalla griglia");
         }
         List<T> valori = new ArrayList<>();
@@ -126,7 +126,7 @@ public class Griglia<T> {
      * per riga. Se la colonna è fuori lancia IllegalArgumentException.
      */
     public List<T> colonna(int colonna) {
-        if(colonna >= numColonne){
+        if(colonna >= numColonne || colonna < 0){
             throw new IllegalArgumentException("La colonna è fuori dalla griglia");   
         }     
         List<T> valori = new ArrayList<>();
